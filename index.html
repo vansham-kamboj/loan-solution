@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Loan Solution - Maintenance</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-main: #0f172a;
+            --pill-bg: #0f172a;
+            --pill-text: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+        }
+
+        .page-wrapper {
+            position: relative;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2rem;
+            z-index: 10;
+        }
+
+        /* Top Section */
+        .top-section {
+            text-align: center;
+            margin-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo {
+            max-width: 200px;
+            max-height: 60px;
+            object-fit: contain;
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #0f172a;
+        }
+        
+        p.subtitle {
+            font-size: 1rem;
+            color: #64748b;
+            margin-top: 0.25rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        /* Center Section */
+        .center-section {
+            position: relative;
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .main-img {
+            max-width: 75%;
+            max-height: 45vh;
+            object-fit: contain;
+            /* No shadow, no animation */
+        }
+
+        /* Small Pill Cards */
+        .pill {
+            position: absolute;
+            background: var(--pill-bg);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--pill-text);
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+            font-size: 0.7rem;
+            box-shadow: 0 4px 10px rgba(15, 23, 42, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .pill span {
+            color: #38bdf8;
+            margin-right: 6px;
+        }
+
+        .pill-1 { top: 18%; left: 8%; }
+        .pill-2 { top: 12%; right: 12%; }
+        .pill-3 { bottom: 15%; left: 12%; }
+        .pill-4 { bottom: 22%; right: 8%; }
+
+        /* Bottom Section */
+        .bottom-section {
+            text-align: center;
+            margin-bottom: 1rem;
+            padding: 0.75rem 2rem;
+            border-top: 1px solid #f1f5f9;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .mail-box {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .mail-box span {
+            font-size: 0.7rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.25rem;
+        }
+
+        .mail-box a {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #0ea5e9;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .mail-box a:hover {
+            color: #0284c7;
+        }
+
+        @media (max-width: 768px) {
+            .pill { padding: 0.3rem 0.8rem; font-size: 0.6rem; }
+            .pill-1 { top: 10%; left: 0%; }
+            .pill-2 { top: 5%; right: 0%; }
+            .pill-3 { bottom: 10%; left: 0%; }
+            .pill-4 { bottom: 15%; right: 0%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="top-section">
+            <img src="logo.png" alt="Loan Solution" class="logo">
+            <h1>System Maintenance</h1>
+            <p class="subtitle">Service will be restored soon</p>
+        </div>
+
+        <div class="center-section">
+            <div class="pill pill-1"><span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span> Security Upgrade</div>
+            <div class="pill pill-2"><span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg></span> Infrastructure</div>
+            <img src="main-img.png" alt="3D Illustration" class="main-img">
+            <div class="pill pill-3"><span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg></span> Data Sync</div>
+            <div class="pill pill-4"><span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> Performance</div>
+        </div>
+
+        <div class="bottom-section">
+            <div class="mail-box">
+                <span>Support Contact</span>
+                <a href="tel:+919879335544">+91-9879335544</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
